@@ -1,0 +1,762 @@
+html {
+	scroll-behavior: smooth; /* enables scrolling animation after clicking on a navigation item */
+	scroll-padding-top: 40px; /* Matches the height of your fixed .navigation bar */
+}
+
+/*nav bar*/
+.logo {
+	color: #000;
+	font-family: "Marinaio Serif";
+	font-size: 30px;
+	font-style: normal;
+	font-weight: 900;
+	text-transform: uppercase;
+	Display: flex;
+	margin-left: 20px;
+	margin-top: 10px;
+	padding-right: 30px;
+}
+
+.nav-links {
+	color: #000;
+	font-family: "Marinaio Serif";
+	font-size: 18px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: normal;
+	display: flex;
+	padding-left: 850px;
+	padding-top: 5px;
+}
+
+.navbar {
+	width: 100%;
+	height: 80px;
+	background: #C6ECFA;
+	display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 3;
+    padding: 5px;
+}
+
+.tickets {
+	width: 112px;
+	height: 36px;
+	background: #F0C35E;
+	color: white;
+	font-family: "Marinaio Serif";
+	font-size: 18px;
+	font-style: normal;
+	font-weight: 700;
+	display: flex;
+	justify-content: center; 
+	align-items: center;
+	border-radius: 12px;
+	padding-top: 7px;
+	padding-right: 15px;
+}
+
+
+ul {
+	list-style: none; /* this removes bullet points on our "list" */
+	margin-top: 10px;
+	margin-left: 20px;
+	margin-right: 20px;
+	font-size: 1.3em;
+}
+
+li {
+	float: right; /* makes all of our links on the right side of the nav bar */
+	margin-left: 20px; /* gives 20px of spacing between each text link */
+}
+
+a {
+	color: black;
+	text-decoration: none; 
+}
+
+
+
+
+/*Section1 Header*/
+
+.container {
+	position: relative;
+}
+
+.picture {
+	width: 100%;
+	height: 1000px;
+	background: url(../images/header.webp) center center;
+	background-size: cover;
+	position: absolute;
+	filter: contrast(120%) brightness(90%)
+	outline: 5px solid rgba(255, 0, 0, 0.2)
+}
+
+
+.top {
+	position: relative;
+	color: #F2F2F2;
+	font-family: "Marinaio Serif";
+	font-size: 60px;
+	font-style: normal;
+	font-weight: 900;
+	line-height: normal;
+	text-transform: uppercase;
+	top: 150px;
+	left: 30px;
+	right: 30px;
+	width: 1600px;
+}
+
+.bottom {
+	position: relative;
+	color: #F2F2F2;
+	font-family: "Marinaio Serif";
+	font-size: 60px;
+	font-style: normal;
+	font-weight: 900;
+	line-height: normal;
+	text-transform: uppercase;
+	left: 30px;
+	right: 30px;
+	top: 400px;
+	padding-left: 650px;
+	width: 1000px;
+}
+
+/*Section2*/
+
+.two {
+	width: 100%;
+	height: 3000px;
+	background: #E6F7FD;
+}
+
+.picturetwo {
+	width: 749px;
+	height: 499px;
+	background: url(../images/nightpic.jpeg);
+	position: relative;
+	left: 150px;
+	top: 650px;
+	background-size: cover;
+	border-top-left-radius: 75px
+}
+
+.headerone { 
+	position: relative;
+	color: #000;
+	font-family: "Marinaio Serif";
+	font-size: 60px;
+	font-style: italic;
+	font-weight: 500;
+	line-height: normal;
+	text-transform: uppercase; 
+	height: 102px;
+	left: 40px;
+	right: 30px;
+	top: 150px;
+	padding-left: 1000px;
+	width: 500px;
+}
+
+.descriptorone {
+	color: #000;
+	font-family: "Averia Serif Libre";
+	font-size: 24px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	height: 206px;
+	left: 50px;
+	right: 30px;
+	padding-top: 180px;
+	padding-left: 1050px;
+	padding-right: 200px;
+}
+
+.anchor {
+	width: 200px;
+	height: 200px;
+	background: url(../images/anchor.png);
+	position: relative;
+	bottom: 1800px;
+	left: 750px;
+	animation: rotate 3s ease-in-out infinite alternate;
+}
+
+@keyframes rotate {
+	0% {transform: rotate(5deg);}
+	100% {transform: rotate(-25deg);}
+}
+
+.wave {
+	width: 270px;
+	height: 120px;
+	background: url(../images/wave.png);
+	position: relative;
+	bottom: 1920px;
+	left: 730px;
+}
+
+.picturethree {
+	width: 749px;
+	height: 499px;
+	background: url(../images/sunlightheader.webp);
+	position: relative;
+	left: 810px;
+	top: 450px;
+	background-size: cover;
+	border-top-right-radius: 75px
+}
+
+.boombox {
+	width: 200px;
+	height: 200px;
+	background: url(../images/boombox.png);
+	position: relative;
+	bottom: 1550px;
+	left: 730px;
+	animation: normrotate 3s ease-in-out infinite alternate;
+}
+
+@keyframes normrotate {
+	0% {transform: rotate(-10deg);}
+	100% {transform: rotate(30deg);}
+}
+
+.headertwo { 
+	position: relative;
+	color: #000;
+	font-family: "Marinaio Serif";
+	font-size: 60px;
+	font-style: italic;
+	font-weight: 500;
+	line-height: normal;
+	text-transform: uppercase; 
+	height: 102px;
+	left: 40px;
+	right: 30px;
+	padding-left: 125px;
+	bottom: 50px;
+	width: 500px;
+}
+
+.descriptortwo {
+	color: #000;
+	font-family: "Averia Serif Libre";
+	font-size: 24px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	height: 206px;
+	left: 50px;
+	right: 30px;
+	padding-left: 165px;
+	padding-right: 1050px;
+}
+
+.buttonone {
+	width: 427px;
+	height: 99px;
+	background: #73C7E5;
+	color: black;
+	font-family: "Marinaio Serif";
+	font-size: 40px;
+	font-style: normal;
+	font-weight: 700;
+	display: flex;
+	justify-content: center; 
+	align-items: center;
+	border-radius: 50px;
+	padding-top: 7px;
+	left: 175px;
+	top: 15px ;
+	position: relative;
+}
+
+.picturefour {
+	width: 749px;
+	height: 499px;
+	background: url(../images/goldenper.webp);
+	position: relative;
+	left: 150px;
+	top: 300px;
+	background-size: cover;
+	border-top-left-radius: 75px
+}
+
+.star {
+	width: 180px;
+	height: 200px;
+	background: url(../images/star.png);
+	position: relative;
+	bottom: 550px;
+	left: 800px;
+	animation: starrotate 3s ease-in-out infinite alternate;
+}
+
+@keyframes starrotate {
+	0% {transform: rotate(-40deg);}
+	100% {transform: rotate(10deg);}
+}
+
+.headerthree { 
+	position: relative;
+	color: #000;
+	font-family: "Marinaio Serif";
+	font-size: 60px;
+	font-style: italic;
+	font-weight: 500;
+	line-height: normal;
+	text-transform: uppercase; 
+	height: 102px;
+	left: 40px;
+	right: 30px;
+	bottom: 200px;
+	padding-left: 1000px;
+	width: 500px;
+}
+
+.descriptorthree {
+	color: #000;
+	font-family: "Averia Serif Libre";
+	font-size: 24px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	height: 206px;
+	bottom: 160px;
+	padding-left: 1050px;
+	padding-right: 200px;
+	position: relative;
+}
+
+.buttontwo {
+	width: 427px;
+	height: 99px;
+	background: #73C7E5;
+	color: black;
+	font-family: "Marinaio Serif";
+	font-size: 40px;
+	font-style: normal;
+	font-weight: 700;
+	display: flex;
+	justify-content: center; 
+	align-items: center;
+	border-radius: 50px;
+	padding-top: 7px;
+	left: 1075px;
+	bottom: 150px;
+	position: relative;
+}
+
+
+/*Section3*/
+
+.three {
+	overflow: visible;
+}
+
+.waveone {
+	width: 100%;
+	height: 100px;
+	background: url(../images//waveillustrations-03.png);
+	position: relative;
+	background-color: transparent;
+	background: cover;
+	z-index: 2;
+	margin-top: -100px;
+}
+
+.bgsecthree {
+	width: 100%;
+	height: 1735px;
+	background: #9AD6EB;
+	position: absolute;
+}
+
+.lineupheader {
+	position: relative;
+	color: solid black;
+	font-family: "Marinaio Serif";
+	font-size: 85px;
+	font-style: normal;
+	font-weight: 900;
+	line-height: normal;
+	text-transform: uppercase;
+	top: 80px;
+	width: 600px;
+	left: 620px;
+}
+
+.lineuppic {
+	width: 725px;
+	height: 900px;
+	background: url(../images/lineup.webp);
+	position: relative;
+	top: 105px;
+	left: 500px;
+	background-size: cover;
+}
+
+.lineupdesc {
+	color: #000;
+	position: relative;
+	text-align: center;
+	font-size: 45px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: normal;
+	text-transform: uppercase;
+	font-family: "Marinaio Serif";
+	width: 500px;
+	left: 620px;
+	top: 150px;
+}
+
+.lineupbutton {
+	width: 611px;
+	height: 131px;
+	background: #F6B829;
+	color: black;
+	font-family: "Marinaio Serif";
+	font-size: 40px;
+	font-style: normal;
+	font-weight: 700;
+	display: flex;
+	text-transform: uppercase;
+	justify-content: center; 
+	align-items: center;
+	border-radius: 75px;
+	padding-top: 7px;
+	position: relative;
+	left: 555px;
+	top: 195px;
+}
+
+/*Section 4*/
+
+.four {
+	width: 100%;
+	height: 1350px;
+	background: #E6F7FD;
+	overflow: visible;
+}
+
+.ticketheader {
+	color: #000;
+	font-family: "Marinaio Serif";
+	font-size: 100px;
+	font-style: normal;
+	font-weight: 900;
+	line-height: normal;
+	width: 371.1px;
+	height: 133px;
+	position: relative;
+	text-transform: uppercase;
+	width: 600px;
+	left: 670px;
+	top: 400px;
+	position: relative;
+}
+
+.thisyeardesc {
+	color: #000;
+	font-family: "Marinaio Serif";
+	font-size: 50px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: normal;
+	width: 371.1px;
+	height: 133px;
+	position: relative;
+	text-transform: uppercase;
+	text-align: center;
+	width: 600px;
+	left: 195px;
+	top: 540px;
+	position: relative;
+
+}
+
+.thisyearbutton {
+	width: 611px;
+	height: 131px;
+	background: #F6B829;
+	color: black;
+	font-family: "Marinaio Serif";
+	font-size: 40px;
+	font-style: normal;
+	font-weight: 700;
+	display: flex;
+	text-transform: uppercase;
+	justify-content: center; 
+	align-items: center;
+	border-radius: 75px;
+	padding-top: 7px;
+	position: relative;
+	left: 185px;
+	top: 625px;
+}
+
+.pastdesc {
+	color: #000;
+	font-family: "Marinaio Serif";
+	font-size: 50px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: normal;
+	width: 371.1px;
+	height: 133px;
+	position: relative;
+	text-transform: uppercase;
+	text-align: center;
+	width: 600px;
+	left: 930px;
+	top: 267px;
+	position: relative;
+
+}
+
+.sixbutton {
+	width: 268px;
+	height: 131px;
+	background: #DE9B03;
+	color: black;
+	font-family: "Marinaio Serif";
+	font-size: 40px;
+	font-style: normal;
+	font-weight: 700;
+	display: flex;
+	text-transform: uppercase;
+	justify-content: center; 
+	align-items: center;
+	border-radius: 75px;
+	padding-top: 7px;
+	position: relative;
+	left: 920px;
+	top: 350px;
+}
+
+.fivebutton {
+	width: 268px;
+	height: 131px;
+	background: #DE9B03;
+	color: black;
+	font-family: "Marinaio Serif";
+	font-size: 40px;
+	font-style: normal;
+	font-weight: 700;
+	display: flex;
+	text-transform: uppercase;
+	justify-content: center; 
+	align-items: center;
+	border-radius: 75px;
+	padding-top: 7px;
+	position: relative;
+	left: 1280px;
+	top: 210px;
+}
+
+.wavetwo {
+	width: 100%;
+	height: 100px;
+	background: url(../images//waveillustrations-01.png);
+	position: relative;
+	background-color: transparent;
+	background: cover;
+	top: 350px;
+}
+
+/*Section 5*/
+
+.wavethree {
+	width: 100%;
+	height: 100px;
+	background: url(../images//waveillustrations-03.png);
+	position: absolute;
+	background-color: transparent;
+	background: cover;
+	margin-top: -100px;
+	z-index: 1;
+}
+
+.five {
+	width: 100%;
+	height: 890px;
+	background: #9AD6EB;
+	position: relative;
+}
+
+
+.merchtext {
+	position: relative;
+	color: #000;
+	font-family: "Marinaio Serif";
+	font-size: 80px;
+	font-style: italic;
+	font-weight: 500;
+	line-height: normal;
+	text-transform: uppercase; 
+	height: 102px;
+	top: 250px;
+	left: 250px;
+	width: 500px;
+}
+
+.merchdesc {
+	color: #000;
+	text-align: center;
+	font-family: "Marinaio Serif";
+	font-size: 60px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: normal;
+	text-transform: uppercase;
+	width: 440px;
+	height: 123px;
+	background: #F6B829;
+	border-radius: 75px;
+	top: 350px;
+	left: 240px;
+	position: relative;
+	justify-content: center;
+	display: flex;
+	align-items: center;
+	padding-top: 15px;
+
+}
+.merchbg {
+	width: 679px;
+	height: 592px;
+	background: #94C5F5;
+	border-top-left-radius: 75px ;
+	position: relative;
+	left: 900px;
+	bottom: 525px; 
+	z-index: 1;
+}
+
+.merchpic {
+	width: 679px;
+	height: 420px;
+	background: url(../images/merch2.png);
+	position: relative;
+	left: 900px;
+	bottom: 10px;
+	background-size: cover;
+	border-top-right-radius: 75px ;
+	z-index: 2;
+}
+
+/*footer*/
+
+.footer {
+	width: 100%;
+	height: 392px;
+	background: #94C5F5;
+	margin-top: -10px;
+}
+
+.Festival {
+	list-style-type: disc;
+	color: white;
+	font-family: "Averia Serif Libre";
+	font-size: 25px;
+	font-style: normal;
+	font-weight: 700;
+	width: 396px;
+	margin-left: 700px;
+	top: -75px;
+	display: flex;
+	flex-direction: column;
+	position: relative;
+	gap: 12px;
+}
+
+.Help {
+	list-style-type: disc;
+	color: white;
+	font-family: "Averia Serif Libre";
+	font-size: 25px;
+	font-style: normal;
+	font-weight: 700;
+	width: 396px;
+	margin-left: 1075px;
+	display: flex;
+	flex-direction: column;
+	position: relative;
+	top: -285px;
+	gap: 12px;
+}
+
+.Socials {
+	list-style-type: disc;
+	color: white;
+	font-family: "Averia Serif Libre";
+	font-size: 25px;
+	font-style: normal;
+	font-weight: 700;
+	width: px;
+	margin-left: 1400px;
+	display: flex;
+	flex-direction: column;
+	position: relative;
+	top: -475px;
+	gap: 12px;
+}
+
+.phonedesc {
+	color: #FFF;
+	font-family: "Averia Serif Libre";
+	font-size: 30px;
+	font-style: normal;
+	font-weight: 700;
+	left: 140px;
+	top: 100px;
+	position: relative;
+	width: 300px;
+}
+
+.phoneone {
+	position: relative;
+	width: 366px;
+	height: 65px;
+	background: #C4E0FA;
+	border-radius: 15px;
+	justify-content: center;
+	align-items: center;
+	top: 140px;
+	right: -130px;
+	display: flex;
+
+}
+
+.plusone {
+	position: relative;
+	color: #FFF;
+	font-family: "Averia Serif Libre";
+	font-size: 30px;
+	font-style: normal;
+	font-weight: 700;
+	display: flex;
+	right: 55px;
+	top: 5px;
+}
+
+.phone {
+	color: #E5F1FD;
+	font-family: "Averia Serif Libre";
+	font-size: 30px;
+	font-style: normal;
+	font-weight: 700;
+	margin-top: -25px;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
